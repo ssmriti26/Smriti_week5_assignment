@@ -14,22 +14,20 @@
 
 ##  Overview
 
-This repository contains solutions to the Week 5 programming exercises completed as part of the FOCPP course. The projects focus on command-line arguments, file handling, data processing, and the use of Python's standard library.
-
-
+This repository contains solutions to the Week 5 programming exercises completed as part of the FOCPP course.  
 ---
 
-##  Learning Outcomes
+## What I Learned
 
-- Working with command-line arguments
-- Processing and analyzing numerical data
-- Creating file backups
-- Using built-in Python modules
-- Handling errors and exceptions
-- Writing efficient and reusable programs
+In this project, I learned how to:
 
----
-
+- Use inputs from the command line
+- Work with and understand number data
+- Make backup copies of files
+- Use Python's built-in tools
+- Fix and handle errors so the program doesn't crash
+- Write clean code that I can use again
+  
 ## Academic Purpose
 
 This repository was created for educational purposes and submitted as part of the Foundation of Computing Programming coursework at The British College.
